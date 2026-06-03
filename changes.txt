@@ -1,0 +1,5 @@
+M       recipes/src/vfs_lwext4/hash
+M       src/lib/vfs/lwext4/block.cc
+M       src/lib/vfs/lwext4/util.h
+M       src/lib/vfs/lwext4/vfs.cc
+
